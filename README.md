@@ -57,13 +57,16 @@ How to set up the ESC for internal mixing with signal 1 for steering and signal 
 The ESC is designed to be cheaply manufactured in batches as small as 5. (The lowest quantity JLC will manufacture)
 The last batch of 5 from JLC cost 22€ including shipping.
 
-The easiest way to get your own ESC manufactured is by importing the .epro file to EasyEDA as a professional projekt.
+The easiest way to get your own ESC manufactured is by importing the .epro file to EasyEDA as a professional project.
 You can find the file under Hardware/Version/... Now select import document and Library.
 Now you need Open the PCB and press order/Order PCB and it will automatically import all the necessary data. Before ordering it will do a design rule check. It should not return any errors and you can continue with the order after it. 
-You don't need to change any settings this way except selecting PCB Assembly. You can change the color, or to lead free finish on the PCB if you want, this does not impact the function at all.
-Now you can continue to the folliwing steps without needing to change anything and finish your order. Don't forget to appy coupons JLC gives out at checkout.
 
-If you want to order larger quanteties, you can pannelize the PCB in easyEDA under Tools/Panelize. This can be cheaper compared to just ordering a larger number of PCBs. You need to chose "Panel by Customer" when ordering if you do that.
+Edit: !!JLC has changed to a new finish for default. Make sure you chose HASL with or without lead, and chose Economy assembly. Otherwise the setup cost will be much higher!!
+
+You don't need to change any settings this way except selecting PCB Assembly. You can change the color, or to lead free finish on the PCB if you want, this does not impact the function at all.
+Now you can continue to the following steps without needing to change anything and finish your order. Don't forget to appy coupons JLC gives out at checkout.
+
+If you want to order larger quantities, you can pannelize the PCB in easyEDA under Tools/Panelize. This can be cheaper compared to just ordering a larger number of PCBs. You need to chose "Panel by Customer" when ordering if you do that.
 
 ### Manufacturing with gerber files
 The other way to get your own PCB manufactured is to upload the Gerber, BOM and CPL file to a manufacturer of choice.
